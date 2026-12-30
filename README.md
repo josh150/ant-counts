@@ -1,6 +1,6 @@
 # ant-counts
 
-How often an ant was in each room of its board, for 4,135 of the 4,349 ants in the [Wander gallery](https://josh150.github.io/ant_catalog.html). The page [Ant visits in 3D](https://josh150.github.io/ant_3d.html) draws these counts. The gallery says what a room is.
+How often an ant was in each room of its board, for 4,135 of the 4,349 ants in the [Wander gallery](https://josh150.github.io/ant_catalog.html). The page [Ant visits in 3D](https://josh150.github.io/ant_3d.html) draws these counts. A room is a block of two by two squares: the one the ant stands on, the one it came from, and the two to the right of those.
 
 `1e10/RRLLR.gz` is the ant with the rule RRLLR after 10¹⁰ moves from a blank board. `list.json` names every word and the lengths it has. Of two rules that are mirror images, only one was run.
 
