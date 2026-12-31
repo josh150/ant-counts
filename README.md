@@ -4,9 +4,9 @@ How often an ant was in each room of its board, for the 4,349 ants in the [Wande
 
 `1e10/RRLLR.gz` is the ant with the rule RRLLR after 10¹⁰ moves from a blank board. `list.json` names every word and the lengths it has. Of two rules that are mirror images, only one was run.
 
-214 ants were 1,500 squares from home before 10⁷ moves. They have 10³ to 10⁶ moves, as far as they got, and `end/LLRLLRR.gz` is the ant at its last move, whose number is the last one in `list.json`. Their files hold every visit.
+Every ant has the run that its picture in the gallery shows. If the length of that run is one digit and zeros, its folder says so: `2e11` is 2 × 10¹¹ moves. Otherwise it is in `end`, and `list.json` has the length. For example, `end/LLRLLRR.gz` is that ant after 26,988 moves, when it was 1,500 squares from home and its run was stopped. These files hold every visit, however far out.
 
-The counts of the other ants stop about 200 squares from home. If the visits in a file add up to clearly fewer than its moves, the ant went farther. The files for 10⁷ moves were saved up to 128 moves late, so theirs can add up to slightly more.
+The other files are earlier points of the same runs. Most of them leave out what was more than about 200 squares from home, so if the visits in a file add up to clearly fewer than its moves, the ant went farther. The files for 10⁷ moves were saved up to 128 moves late, so theirs can add up to slightly more.
 
 ## Format
 
